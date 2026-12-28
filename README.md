@@ -1,5 +1,5 @@
 # OpenCV-Emotion-Detection
-中山大学课程设计：基于OpenCV与C++的实时人脸情绪识别系统
+课程设计：基于OpenCV与C++的实时人脸情绪识别系统
 
 ## 项目简介
 本项目使用C++与OpenCV4.8.0开发，调用摄像头实时识别人脸，支持多人脸跟踪，识别7种情绪：Angry, Disgust, Fear, Happy, Sad, Surprised, Neutral。
